@@ -1,0 +1,26 @@
+# macOS / editors
+.DS_Store
+.idea/
+*.iml
+
+# Gradle / Android build artifacts
+.gradle/
+build/
+local.properties
+*.apk
+*.aab
+
+# Do NOT commit proprietary or large binaries / personal data
+*.bundle
+patched*.bundle
+*.so
+*.img
+*.squashfs
+*.zip
+*.db
+*.pem
+*.key
+id_rsa*
+id_tesla*
+*.keystore
+*.jks

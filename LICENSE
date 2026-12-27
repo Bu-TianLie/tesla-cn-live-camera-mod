@@ -1,0 +1,66 @@
+Personal Non-Commercial Research License 1.0 (PNCRL-1.0)
+====================================================
+
+Copyright (c) 2026 The tesla-cn-live-camera-mod authors/contributors
+
+This repository (scripts, source code, documentation, patch offsets and
+checksum values; collectively the "Work") is provided under the following
+terms. By using, copying, modifying or distributing the Work, you agree to
+these terms.
+
+1. GRANT
+   Subject to the conditions below, you are granted a worldwide, royalty-free,
+   non-exclusive license to use, reproduce, modify, and redistribute the Work
+   for PERSONAL, NON-COMMERCIAL RESEARCH AND STUDY purposes only, including
+   on vehicles and devices that you own, subject to applicable law.
+
+2. NON-COMMERCIAL / NO MONETIZATION
+   You MUST NOT use the Work, or any derivative of it, for commercial
+   purposes. This includes, without limitation: selling, reselling, licensing,
+   renting, or charging for the Work or any modified version; providing paid
+   modification, installation, support or "unlock" services based on it;
+   bundling it into a commercial product or subscription; or using it to
+   advertise or promote commercial services. No monetization of any kind is
+   permitted.
+
+3. NO AFFILIATION WITH TESLA
+   The Work is an independent, unofficial research project. It is NOT
+   affiliated with, sponsored by, endorsed by, or authorized by Tesla, Inc. or
+   any of its affiliates. "Tesla", "Sentry Mode", and other marks are
+   trademarks of Tesla, Inc. References to Tesla products are descriptive only.
+
+4. NO PROPRIETARY MATERIALS INCLUDED
+   The Work does not contain Tesla proprietary source code, firmware images,
+   application binaries, or modified binaries. It contains only offsets, byte
+   sequences, scripts, documentation, and checksums. You must obtain any such
+   binaries or applications yourself from devices you legally own. You must
+   not redistribute proprietary Tesla binaries or modified versions of them
+   under this license.
+
+5. LEGAL COMPLIANCE & RISK
+   You are solely responsible for compliance with all applicable laws,
+   regulations, and contractual terms (including vehicle warranty terms,
+   terms of service, and local laws regarding recording, privacy, and road
+   use). Modifying vehicle software may void warranties, violate terms of
+   service, or create safety risks. Never perform any modification or use the
+   Work while driving; ensure the vehicle is safely parked. Use at your own
+   risk.
+
+6. REDISTRIBUTION
+   You may redistribute copies or modified versions of the Work provided
+   that: (a) this license and the disclaimer are included unchanged; (b) no
+   commercial use is made; and (c) you do not imply endorsement by the authors
+   or by Tesla, Inc.
+
+7. NO WARRANTY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS
+   IN THE WORK.
+
+8. TERMINATION
+   Any use in violation of this license automatically terminates your rights
+   under it.

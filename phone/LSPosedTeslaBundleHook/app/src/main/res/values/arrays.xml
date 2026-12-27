@@ -1,0 +1,5 @@
+<resources>
+    <string-array name="xposed_scope">
+        <item>com.teslamotors.tesla</item>
+    </string-array>
+</resources>
