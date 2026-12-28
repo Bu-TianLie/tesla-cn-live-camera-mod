@@ -16,6 +16,8 @@
 
 做法：车机侧用内存 bind-mount 补丁（不改只读 rootfs，重启即失效），手机侧用 LSPosed 模块把 Tesla App 的 JS bundle 重定向到打过补丁的 bundle（不改 APK 签名、不重装）。
 
+# 手机侧不改app的方式
+## 那就是在手机上空调页面打开宠物模式，可以直接查看摄像头
 ## 已验证的软硬件环境
 
 详细版本/校验值见 [docs/versions.md](docs/versions.md)，概要：
